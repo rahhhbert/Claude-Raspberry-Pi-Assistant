@@ -114,6 +114,7 @@ Each milestone has a concrete test for when it's done.
 ### Ideas for later
 
 - Turn smart lights on and off
+- Be compatible with the AI-Discord-Bot
 
 ## Why I built this
 
